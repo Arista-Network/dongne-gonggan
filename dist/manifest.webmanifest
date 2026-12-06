@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "lang": "ko",
+  "name": "동네공간 - 우리동네 공공시설 찾기",
+  "short_name": "동네공간",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#155b49",
+  "background_color": "#f6f8f5",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

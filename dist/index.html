@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="무료·유료 공공시설의 개방 시간, 이용료와 신청 방법을 찾아보세요.">
+  <title>동네공간 - 우리동네 공공시설 찾기</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="theme-color" content="#155b49">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>동네공간</a>
+    </div>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <h1 id="page-title"><span>우리 동네</span> 공공시설 찾기</h1>
+        <p>체육관부터 회의실까지, 이용료와 신청 방법을 확인하세요.</p>
+      </div>
+      <div class="hero-map" aria-hidden="true"><span class="map-pin"></span></div>
+    </section>
+    <div class="wrap workspace">
+      <form id="filters" class="filters">
+        <label class="search">시설 이름 또는 주소 <input id="query" type="search" placeholder="예: 배드민턴, 회의실, 강릉"></label>
+        <div class="select-row">
+          <label>시·도 <select id="region"><option value="">전국</option></select></label>
+          <label>시·군·구 <select id="district" disabled><option value="">전체</option></select></label>
+          <label>시설 유형 <select id="category"><option value="">전체</option></select></label>
+          <label>이용료 <select id="cost"><option value="free" selected>무료</option><option value="paid">유료</option><option value="">전체</option></select></label>
+        </div>
+        <div class="filter-actions">
+          <label class="check"><input id="weekend" type="checkbox"> 주말 개방 시간 있음</label>
+          <button type="reset" class="quiet">필터 초기화</button>
+        </div>
+      </form>
+      <section aria-labelledby="results-title">
+        <div class="results-heading"><h2 id="results-title">검색 결과</h2><p id="status" role="status">공식 시설 자료를 불러오는 중입니다.</p></div>
+        <div id="results" class="grid"></div>
+        <button id="more" type="button" class="more" hidden>시설 더 보기</button>
+      </section>
+    </div>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-top"><button type="submit" aria-label="상세 정보 닫기" class="quiet">닫기</button></form>
+    <div id="detail-content"></div>
+  </dialog>
+  <footer class="wrap">시설별 이용 조건과 예약 가능 여부는 운영기관에서 확인하세요.</footer>
+</body>
+</html>
