@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "io.github.aristanetwork.dongnegonggan", "sha256_cert_fingerprints": ["9B:9F:E3:09:DF:4D:82:1B:C7:27:22:70:4A:3E:EE:36:0E:CC:50:92:3C:50:5F:CB:C6:9D:86:EC:8C:4A:8A:FD"]}}]
