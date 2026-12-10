@@ -132,6 +132,7 @@ function showDetail(f) {
     ${bookingDetails(f, phone, route)}
     <dl>${info.filter(([, value]) => value).map(([label, value]) => `<dt>${label}</dt><dd>${escape(value)}</dd>`).join('')}</dl>
     <p class="minor">휴관일, 이용 자격과 예약 가능 여부는 운영기관에서 확인하세요.</p>
+    <p class="minor">자료 출처: <a href="https://www.data.go.kr/data/15013117/standard.do">공공데이터포털 전국공공시설개방정보표준데이터</a> · 예약 링크 출처: <a href="https://www.eshare.go.kr">공유누리</a>. 본 앱은 정부 기관을 대표하지 않습니다.</p>
     <div class="row links">
       <a class="link-button" href="${escape(map)}" target="_blank" rel="noopener noreferrer">지도에서 보기</a>
     </div>`;
