@@ -30,8 +30,15 @@ jobs:
           ref: main
           persist-credentials: false
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      # upload-pages-artifact는 숨김 디렉토리(.well-known)를 아티팩트에서 빼서
+      # assetlinks.json이 배포되지 않았음. dist 전체를 tar로 직접 묶어 숨김 파일까지 포함.
+      - name: Package site including hidden directories
+        run: tar -cf /tmp/github-pages.tar -C dist .
+      - uses: actions/upload-artifact@v4
         with:
-          path: dist
+          name: github-pages
+          path: /tmp/github-pages.tar
+          if-no-files-found: error
+          retention-days: 1
       - uses: actions/deploy-pages@v4
         id: deployment
